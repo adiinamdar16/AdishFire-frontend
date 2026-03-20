@@ -3,12 +3,6 @@ import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import "./About.css";
 
-const TEAM = [
-  { name: "Adish Sharma", role: "Founder & CEO", emoji: "👨‍💼" },
-  { name: "Priya Sharma", role: "Operations Head", emoji: "👩‍💼" },
-  { name: "Ravi Patil", role: "Lead Technician", emoji: "👨‍🔧" },
-  { name: "Suresh Kumar", role: "Sales Manager", emoji: "👨‍💻" },
-];
 
 function About() {
   const navigate = useNavigate();

@@ -4,7 +4,6 @@ import ProductCard from "../components/ProductCard";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import "./products.css";
-import API from "../config";
 
 const CATEGORIES = ["All", "ABC", "CO2", "Water & Foam", "Clean Agent", "Accessories"];
 

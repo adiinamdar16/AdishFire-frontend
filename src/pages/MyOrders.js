@@ -25,10 +25,10 @@ function MyOrders() {
   const [loading, setLoading] = useState(true);
   const [expanded, setExpanded] = useState(null);
 
-  useEffect(() => {
+    useEffect(() => {
     if (!user) { navigate("/login"); return; }
     fetchOrders();
-  }, [user]);
+    }, []);
 
   const fetchOrders = async () => {
     try {
