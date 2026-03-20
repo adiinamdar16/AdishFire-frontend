@@ -1,0 +1,221 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&display=swap');
+
+.navbar {
+  background: #0b1f3a;
+  padding: 0 60px;
+  height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.3);
+}
+
+/* LOGO */
+.navbar-logo a {
+  display: flex; align-items: center; gap: 10px;
+  text-decoration: none; color: white;
+}
+.logo-icon { font-size: 1.3rem; }
+.logo-text {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 1.2rem; font-weight: 800;
+  letter-spacing: 1.5px; color: white; white-space: nowrap;
+}
+.logo-accent { color: #e63946; }
+
+/* DESKTOP LINKS */
+.navbar-links {
+  display: flex; gap: 28px; align-items: center;
+}
+.navbar-links a {
+  color: rgba(255,255,255,0.78);
+  text-decoration: none;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 0.88rem; font-weight: 700;
+  letter-spacing: 1.2px; transition: color 0.2s;
+  position: relative; padding-bottom: 2px;
+}
+.navbar-links a::after {
+  content: ''; position: absolute;
+  bottom: -2px; left: 0;
+  width: 0; height: 2px;
+  background: #e63946; transition: width 0.2s;
+}
+.navbar-links a:hover { color: white; }
+.navbar-links a:hover::after { width: 100%; }
+
+/* RIGHT */
+.navbar-right {
+  display: flex; align-items: center; gap: 10px;
+}
+
+/* CART */
+.cart-btn {
+  position: relative; background: #e63946; border: none;
+  color: white; width: 40px; height: 40px; border-radius: 50%;
+  font-size: 1rem; cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  transition: background 0.2s; flex-shrink: 0;
+}
+.cart-btn:hover { background: #c1121f; }
+.cart-badge {
+  position: absolute; top: -4px; right: -4px;
+  background: white; color: #e63946;
+  font-size: 0.62rem; font-weight: 800;
+  min-width: 17px; height: 17px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+}
+
+/* LOGIN BUTTON */
+.login-btn {
+  background: rgba(255,255,255,0.1);
+  color: white; border: 1px solid rgba(255,255,255,0.25);
+  padding: 8px 18px; border-radius: 20px;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 0.88rem; font-weight: 700;
+  letter-spacing: 0.5px; cursor: pointer;
+  transition: background 0.2s;
+}
+.login-btn:hover { background: rgba(255,255,255,0.18); }
+
+/* USER MENU */
+.user-menu-wrap { position: relative; }
+
+.user-btn {
+  display: flex; align-items: center; gap: 8px;
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+  color: white; padding: 6px 12px 6px 6px;
+  border-radius: 24px; cursor: pointer;
+  transition: background 0.2s;
+}
+.user-btn:hover { background: rgba(255,255,255,0.18); }
+
+.user-avatar {
+  width: 28px; height: 28px; border-radius: 50%;
+  background: #e63946;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 0.85rem; font-weight: 900; color: white;
+  flex-shrink: 0;
+}
+
+.user-name {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 0.88rem; font-weight: 700;
+  letter-spacing: 0.5px; max-width: 80px;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+
+.user-chevron { font-size: 0.65rem; opacity: 0.7; }
+
+/* DROPDOWN */
+.user-dropdown {
+  position: absolute; top: calc(100% + 10px); right: 0;
+  background: white; border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+  min-width: 200px; overflow: hidden;
+  animation: dropIn 0.18s ease;
+  z-index: 1001;
+}
+
+@keyframes dropIn {
+  from { opacity: 0; transform: translateY(-8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.user-dropdown-header {
+  padding: 14px 16px 12px;
+  border-bottom: 1px solid #f0f2f7;
+}
+
+.ud-name {
+  font-weight: 700; font-size: 0.92rem; color: #0b1f3a;
+}
+.ud-email { font-size: 0.78rem; color: #888; margin-top: 2px; }
+
+.user-dropdown button {
+  display: block; width: 100%;
+  padding: 12px 16px; text-align: left;
+  background: none; border: none;
+  font-size: 0.88rem; font-weight: 600;
+  color: #333; cursor: pointer;
+  transition: background 0.15s;
+  font-family: 'Barlow', sans-serif;
+  border-bottom: 1px solid #f8f9fc;
+}
+.user-dropdown button:last-child { border-bottom: none; }
+.user-dropdown button:hover { background: #f4f6f9; }
+
+/* HAMBURGER */
+.hamburger {
+  display: none; flex-direction: column;
+  justify-content: center; gap: 5px;
+  background: none; border: none; cursor: pointer;
+  padding: 6px; width: 38px; height: 38px;
+}
+.hamburger span {
+  display: block; width: 22px; height: 2px;
+  background: white; border-radius: 2px;
+  transition: all 0.28s ease;
+}
+.hamburger.active span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.hamburger.active span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+.hamburger.active span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+.nav-backdrop {
+  position: fixed; inset: 0;
+  background: rgba(0,0,0,0.5);
+  z-index: 998; top: 68px;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+  .navbar { padding: 0 24px; }
+  .navbar-links { gap: 18px; }
+  .user-name { display: none; }
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .navbar { padding: 0 16px; height: 60px; }
+  .logo-text { font-size: 1rem; }
+  .hamburger { display: flex; }
+  .nav-backdrop { top: 60px; }
+
+  .navbar-links {
+    display: none;
+    position: fixed;
+    top: 60px; left: 0; right: 0;
+    background: #0b1f3a;
+    flex-direction: column; gap: 0;
+    padding: 6px 0 20px;
+    box-shadow: 0 12px 32px rgba(0,0,0,0.5);
+    z-index: 999;
+    border-top: 1px solid rgba(255,255,255,0.08);
+  }
+  .navbar-links.open {
+    display: flex;
+    animation: slideDown 0.22s ease;
+  }
+  @keyframes slideDown {
+    from { opacity: 0; transform: translateY(-8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .navbar-links a {
+    padding: 15px 24px; width: 100%;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+    font-size: 0.95rem;
+  }
+  .navbar-links a:last-child { border-bottom: none; }
+  .navbar-links a::after { display: none; }
+
+  .user-dropdown { right: -10px; }
+}
+
+@media (max-width: 360px) {
+  .logo-text { font-size: 0.85rem; }
+}

@@ -1,0 +1,9 @@
+import { useState } from 'react';
+
+export default function ImageDisplay() {
+    return (
+        <div>
+            <img src="/images/abc.jpg" alt="Product image" />
+        </div>
+    );
+}

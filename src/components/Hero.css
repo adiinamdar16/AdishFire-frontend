@@ -1,0 +1,142 @@
+.hero {
+  height: 90vh;
+  background: linear-gradient(rgba(11,28,45,0.8), rgba(11,28,45,0.8)),
+    url("https://images.unsplash.com/photo-1581091870627-3a21ffbb0f23")
+      center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+.hero-content h1 {
+  font-size: 55px;
+  font-weight: 700;
+}
+
+.hero-content p {
+  margin: 20px 0;
+  font-size: 20px;
+}
+
+.hero-buttons button {
+  margin: 10px;
+  padding: 12px 30px;
+  font-weight: 600;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: #c62828;
+  color: white;
+  border: none;
+}
+
+.btn-outline {
+  border: 2px solid white;
+  background: transparent;
+  color: white;
+}
+
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(11,28,45,0.75), rgba(11,28,45,0.75)),
+    url("https://images.unsplash.com/photo-1581091870627-3a21ffbb0f23")
+      center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 0 20px;
+}
+
+.hero-content {
+  max-width: 900px;
+}
+
+.hero h1 {
+  font-size: 60px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.hero p {
+  font-size: 20px;
+  margin: 25px 0 35px;
+}
+
+.hero-buttons button {
+  padding: 14px 32px;
+  font-weight: 600;
+  margin: 0 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.btn-red {
+  background: #e53935;
+  color: white;
+  border: none;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid white;
+  color: white;
+}
+
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(15,23,42,0.85), rgba(15,23,42,0.85)),
+    url("https://images.unsplash.com/photo-1581091870627-3a21ffbb0f23")
+      center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+.hero-content {
+  max-width: 900px;
+  margin: auto;
+}
+
+.hero h1 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 64px;
+  font-weight: 800;
+}
+
+.hero p {
+  font-size: 20px;
+  margin: 30px 0;
+  color: #e2e8f0;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn-primary {
+  background: #ef4444;
+  border: none;
+  padding: 14px 32px;
+  color: white;
+  font-weight: 600;
+  border-radius: 6px;
+}
+
+.btn-secondary {
+  border: 2px solid white;
+  background: transparent;
+  padding: 14px 32px;
+  color: white;
+  font-weight: 600;
+  border-radius: 6px;
+}
